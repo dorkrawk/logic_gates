@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "id": "comp_50919339-4a04-4b8c-baca-2eb9522055a5",
+      "type": "TEXT_LABEL",
+      "x": 80,
+      "y": 40,
+      "userValue": "Make Numbers from 1s and 0s"
+    },
+    {
+      "id": "comp_d3a1aa79-55b7-45f2-ae9a-30172309dfb9",
+      "type": "BINARY_INPUT",
+      "x": 80,
+      "y": 120,
+      "userValue": 0
+    },
+    {
+      "id": "comp_4d70c993-cf37-4ebd-b17e-742778c68055",
+      "type": "BINARY_INPUT",
+      "x": 200,
+      "y": 120,
+      "userValue": 0
+    },
+    {
+      "id": "comp_6a09f16a-35d8-44f3-8eab-2f58f2434b43",
+      "type": "BINARY_INPUT",
+      "x": 320,
+      "y": 120,
+      "userValue": 0
+    },
+    {
+      "id": "comp_61ca4179-8103-4be2-9a45-8f77f1a0a01b",
+      "type": "BINARY_INPUT",
+      "x": 440,
+      "y": 120,
+      "userValue": 0
+    },
+    {
+      "id": "comp_8c814dee-03bf-47b5-b98b-8a770f57c4af",
+      "type": "BINARY_INPUT",
+      "x": 560,
+      "y": 120,
+      "userValue": 0
+    },
+    {
+      "id": "comp_ffad744b-9e2e-4240-8155-172309526c2e",
+      "type": "BINARY_INPUT",
+      "x": 680,
+      "y": 120,
+      "userValue": 1
+    },
+    {
+      "id": "comp_96d4805a-95c7-4bd1-b34c-60c21e11a83e",
+      "type": "BINARY_INPUT",
+      "x": 800,
+      "y": 120,
+      "userValue": 0
+    },
+    {
+      "id": "comp_a1b5a239-5340-42c7-9aea-c5d4255d8da3",
+      "type": "BINARY_INPUT",
+      "x": 920,
+      "y": 120,
+      "userValue": 0
+    },
+    {
+      "id": "comp_70070c23-1603-4046-98fc-2fba07175600",
+      "type": "BIG_NUMBER_OUTPUT",
+      "x": 520,
+      "y": 400,
+      "userValue": null
+    },
+    {
+      "id": "comp_48188063-49b7-43b0-beed-516bdaf8edfa",
+      "type": "TEXT_LABEL",
+      "x": 960,
+      "y": 200,
+      "userValue": "1"
+    },
+    {
+      "id": "comp_68d98dc6-0726-45bd-921f-16b5fc56fada",
+      "type": "TEXT_LABEL",
+      "x": 840,
+      "y": 200,
+      "userValue": "2"
+    },
+    {
+      "id": "comp_eca9ca75-101c-4298-8f19-de25c79f6700",
+      "type": "TEXT_LABEL",
+      "x": 720,
+      "y": 200,
+      "userValue": "4"
+    },
+    {
+      "id": "comp_999b55cb-769b-4f04-988c-a2ac29644273",
+      "type": "TEXT_LABEL",
+      "x": 600,
+      "y": 200,
+      "userValue": "8"
+    },
+    {
+      "id": "comp_bb42d8f5-adac-4a48-b352-b92c57832a8e",
+      "type": "TEXT_LABEL",
+      "x": 480,
+      "y": 200,
+      "userValue": "16"
+    },
+    {
+      "id": "comp_72d52505-baf4-4148-addf-a4444056088c",
+      "type": "TEXT_LABEL",
+      "x": 360,
+      "y": 200,
+      "userValue": "32"
+    },
+    {
+      "id": "comp_5379e81a-3fb1-4517-ad4e-72e6d3672053",
+      "type": "TEXT_LABEL",
+      "x": 240,
+      "y": 200,
+      "userValue": "64"
+    },
+    {
+      "id": "comp_8e1abe14-e9a2-4aee-a994-a91044f5f203",
+      "type": "TEXT_LABEL",
+      "x": 120,
+      "y": 200,
+      "userValue": "128"
+    }
+  ],
+  "wires": [
+    {
+      "id": "wire_0ca5c3f5-ddb5-44d0-85f4-02d92eb94c3c",
+      "fromComponentId": "comp_a1b5a239-5340-42c7-9aea-c5d4255d8da3",
+      "fromOutputIndex": 0,
+      "toComponentId": "comp_70070c23-1603-4046-98fc-2fba07175600",
+      "toInputIndex": 7
+    },
+    {
+      "id": "wire_632e6104-a0b9-48cc-affe-8e29d4e12842",
+      "fromComponentId": "comp_96d4805a-95c7-4bd1-b34c-60c21e11a83e",
+      "fromOutputIndex": 0,
+      "toComponentId": "comp_70070c23-1603-4046-98fc-2fba07175600",
+      "toInputIndex": 6
+    },
+    {
+      "id": "wire_74f0995e-4b0d-4ce4-8836-60313fd0d433",
+      "fromComponentId": "comp_ffad744b-9e2e-4240-8155-172309526c2e",
+      "fromOutputIndex": 0,
+      "toComponentId": "comp_70070c23-1603-4046-98fc-2fba07175600",
+      "toInputIndex": 5
+    },
+    {
+      "id": "wire_f37d42d4-af58-4cdc-afc1-ef4537173ea0",
+      "fromComponentId": "comp_8c814dee-03bf-47b5-b98b-8a770f57c4af",
+      "fromOutputIndex": 0,
+      "toComponentId": "comp_70070c23-1603-4046-98fc-2fba07175600",
+      "toInputIndex": 4
+    },
+    {
+      "id": "wire_4ed381dc-a708-4b3d-a2a4-359218cb6236",
+      "fromComponentId": "comp_61ca4179-8103-4be2-9a45-8f77f1a0a01b",
+      "fromOutputIndex": 0,
+      "toComponentId": "comp_70070c23-1603-4046-98fc-2fba07175600",
+      "toInputIndex": 3
+    },
+    {
+      "id": "wire_ad180c94-8f5d-4a90-bf69-828d8bb09fe7",
+      "fromComponentId": "comp_6a09f16a-35d8-44f3-8eab-2f58f2434b43",
+      "fromOutputIndex": 0,
+      "toComponentId": "comp_70070c23-1603-4046-98fc-2fba07175600",
+      "toInputIndex": 2
+    },
+    {
+      "id": "wire_79de3352-02f5-4fdb-98b4-13ee234fbba4",
+      "fromComponentId": "comp_4d70c993-cf37-4ebd-b17e-742778c68055",
+      "fromOutputIndex": 0,
+      "toComponentId": "comp_70070c23-1603-4046-98fc-2fba07175600",
+      "toInputIndex": 1
+    },
+    {
+      "id": "wire_614c3795-5c8b-43f0-965a-6a2dec8c258e",
+      "fromComponentId": "comp_d3a1aa79-55b7-45f2-ae9a-30172309dfb9",
+      "fromOutputIndex": 0,
+      "toComponentId": "comp_70070c23-1603-4046-98fc-2fba07175600",
+      "toInputIndex": 0
+    }
+  ]
+}

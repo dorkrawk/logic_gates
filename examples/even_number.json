@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "components": [
+    { "id": "title",      "type": "TEXT_LABEL",    "x": 80,  "y": 40,  "userValue": "Is This Number Even?" },
+    { "id": "decimal_in", "type": "DECIMAL_INPUT", "x": 80,  "y": 160, "userValue": 0 },
+    { "id": "not_gate",   "type": "NOT",           "x": 280, "y": 240, "userValue": null },
+    { "id": "even_out",   "type": "BINARY_OUTPUT", "x": 480, "y": 240, "userValue": null }
+  ],
+  "wires": [
+    {
+      "id": "wire_lsb_not",
+      "fromComponentId": "decimal_in",
+      "fromOutputIndex": 3,
+      "toComponentId":   "not_gate",
+      "toInputIndex":    0
+    },
+    {
+      "id": "wire_not_out",
+      "fromComponentId": "not_gate",
+      "fromOutputIndex": 0,
+      "toComponentId":   "even_out",
+      "toInputIndex":    0
+    }
+  ]
+}

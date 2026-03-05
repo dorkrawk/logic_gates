@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "id": "title",
+      "type": "TEXT_LABEL",
+      "x": 80,
+      "y": 0,
+      "userValue": "4-Bit Full Adder"
+    },
+    {
+      "id": "in_a",
+      "type": "DECIMAL_INPUT",
+      "x": 40,
+      "y": 80,
+      "userValue": 14
+    },
+    {
+      "id": "in_b",
+      "type": "DECIMAL_INPUT",
+      "x": 240,
+      "y": 80,
+      "userValue": 10
+    },
+    {
+      "id": "xor_ab_3",
+      "type": "XOR",
+      "x": 480,
+      "y": 80,
+      "userValue": null
+    },
+    {
+      "id": "and_ab_3",
+      "type": "AND",
+      "x": 480,
+      "y": 200,
+      "userValue": null
+    },
+    {
+      "id": "xor_s3",
+      "type": "XOR",
+      "x": 680,
+      "y": 80,
+      "userValue": null
+    },
+    {
+      "id": "and_c3",
+      "type": "AND",
+      "x": 680,
+      "y": 200,
+      "userValue": null
+    },
+    {
+      "id": "or_3",
+      "type": "OR",
+      "x": 880,
+      "y": 200,
+      "userValue": null
+    },
+    {
+      "id": "xor_ab_2",
+      "type": "XOR",
+      "x": 480,
+      "y": 320,
+      "userValue": null
+    },
+    {
+      "id": "and_ab_2",
+      "type": "AND",
+      "x": 480,
+      "y": 440,
+      "userValue": null
+    },
+    {
+      "id": "xor_s2",
+      "type": "XOR",
+      "x": 680,
+      "y": 320,
+      "userValue": null
+    },
+    {
+      "id": "and_c2",
+      "type": "AND",
+      "x": 680,
+      "y": 440,
+      "userValue": null
+    },
+    {
+      "id": "or_2",
+      "type": "OR",
+      "x": 880,
+      "y": 440,
+      "userValue": null
+    },
+    {
+      "id": "xor_ab_1",
+      "type": "XOR",
+      "x": 480,
+      "y": 560,
+      "userValue": null
+    },
+    {
+      "id": "and_ab_1",
+      "type": "AND",
+      "x": 480,
+      "y": 680,
+      "userValue": null
+    },
+    {
+      "id": "xor_s1",
+      "type": "XOR",
+      "x": 680,
+      "y": 560,
+      "userValue": null
+    },
+    {
+      "id": "and_c1",
+      "type": "AND",
+      "x": 680,
+      "y": 680,
+      "userValue": null
+    },
+    {
+      "id": "or_1",
+      "type": "OR",
+      "x": 880,
+      "y": 680,
+      "userValue": null
+    },
+    {
+      "id": "xor_0",
+      "type": "XOR",
+      "x": 480,
+      "y": 800,
+      "userValue": null
+    },
+    {
+      "id": "and_0",
+      "type": "AND",
+      "x": 480,
+      "y": 920,
+      "userValue": null
+    },
+    {
+      "id": "out",
+      "type": "BIG_NUMBER_OUTPUT",
+      "x": 1120,
+      "y": 80,
+      "userValue": null
+    },
+    {
+      "id": "comp_a8b47946-0e5a-41dc-be56-2aa9cf56ac5a",
+      "type": "TEXT_LABEL",
+      "x": 160,
+      "y": 120,
+      "userValue": "+"
+    },
+    {
+      "id": "comp_01e40af6-1ea5-4760-a2b4-231d6ee7b75d",
+      "type": "TEXT_LABEL",
+      "x": 1040,
+      "y": 120,
+      "userValue": "="
+    }
+  ],
+  "wires": [
+    {
+      "id": "w_a3_xab",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 0,
+      "toComponentId": "xor_ab_3",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_b3_xab",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 0,
+      "toComponentId": "xor_ab_3",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_a3_aab",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 0,
+      "toComponentId": "and_ab_3",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_b3_aab",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 0,
+      "toComponentId": "and_ab_3",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_xab3_xs3",
+      "fromComponentId": "xor_ab_3",
+      "fromOutputIndex": 0,
+      "toComponentId": "xor_s3",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_xab3_ac3",
+      "fromComponentId": "xor_ab_3",
+      "fromOutputIndex": 0,
+      "toComponentId": "and_c3",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_cin3_xs3",
+      "fromComponentId": "or_2",
+      "fromOutputIndex": 0,
+      "toComponentId": "xor_s3",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_cin3_ac3",
+      "fromComponentId": "or_2",
+      "fromOutputIndex": 0,
+      "toComponentId": "and_c3",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_aab3_or3",
+      "fromComponentId": "and_ab_3",
+      "fromOutputIndex": 0,
+      "toComponentId": "or_3",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_ac3_or3",
+      "fromComponentId": "and_c3",
+      "fromOutputIndex": 0,
+      "toComponentId": "or_3",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_xs3_out",
+      "fromComponentId": "xor_s3",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 4
+    },
+    {
+      "id": "w_or3_out",
+      "fromComponentId": "or_3",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 3
+    },
+    {
+      "id": "w_a2_xab",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 1,
+      "toComponentId": "xor_ab_2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_b2_xab",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 1,
+      "toComponentId": "xor_ab_2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_a2_aab",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 1,
+      "toComponentId": "and_ab_2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_b2_aab",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 1,
+      "toComponentId": "and_ab_2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_xab2_xs2",
+      "fromComponentId": "xor_ab_2",
+      "fromOutputIndex": 0,
+      "toComponentId": "xor_s2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_xab2_ac2",
+      "fromComponentId": "xor_ab_2",
+      "fromOutputIndex": 0,
+      "toComponentId": "and_c2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_cin2_xs2",
+      "fromComponentId": "or_1",
+      "fromOutputIndex": 0,
+      "toComponentId": "xor_s2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_cin2_ac2",
+      "fromComponentId": "or_1",
+      "fromOutputIndex": 0,
+      "toComponentId": "and_c2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_aab2_or2",
+      "fromComponentId": "and_ab_2",
+      "fromOutputIndex": 0,
+      "toComponentId": "or_2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_ac2_or2",
+      "fromComponentId": "and_c2",
+      "fromOutputIndex": 0,
+      "toComponentId": "or_2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_xs2_out",
+      "fromComponentId": "xor_s2",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 5
+    },
+    {
+      "id": "w_a1_xab",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 2,
+      "toComponentId": "xor_ab_1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_b1_xab",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 2,
+      "toComponentId": "xor_ab_1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_a1_aab",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 2,
+      "toComponentId": "and_ab_1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_b1_aab",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 2,
+      "toComponentId": "and_ab_1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_xab1_xs1",
+      "fromComponentId": "xor_ab_1",
+      "fromOutputIndex": 0,
+      "toComponentId": "xor_s1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_xab1_ac1",
+      "fromComponentId": "xor_ab_1",
+      "fromOutputIndex": 0,
+      "toComponentId": "and_c1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_cin1_xs1",
+      "fromComponentId": "and_0",
+      "fromOutputIndex": 0,
+      "toComponentId": "xor_s1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_cin1_ac1",
+      "fromComponentId": "and_0",
+      "fromOutputIndex": 0,
+      "toComponentId": "and_c1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_aab1_or1",
+      "fromComponentId": "and_ab_1",
+      "fromOutputIndex": 0,
+      "toComponentId": "or_1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_ac1_or1",
+      "fromComponentId": "and_c1",
+      "fromOutputIndex": 0,
+      "toComponentId": "or_1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_xs1_out",
+      "fromComponentId": "xor_s1",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 6
+    },
+    {
+      "id": "w_a0_x0",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 3,
+      "toComponentId": "xor_0",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_b0_x0",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 3,
+      "toComponentId": "xor_0",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_a0_a0",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 3,
+      "toComponentId": "and_0",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w_b0_a0",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 3,
+      "toComponentId": "and_0",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w_x0_out",
+      "fromComponentId": "xor_0",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 7
+    }
+  ]
+}

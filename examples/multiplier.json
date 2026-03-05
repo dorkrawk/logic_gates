@@ -1,0 +1,1477 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "id": "title",
+      "type": "TEXT_LABEL",
+      "x": 40,
+      "y": 0,
+      "userValue": "Multiplier"
+    },
+    {
+      "id": "in_a",
+      "type": "DECIMAL_INPUT",
+      "x": 40,
+      "y": 80,
+      "userValue": 6
+    },
+    {
+      "id": "in_b",
+      "type": "DECIMAL_INPUT",
+      "x": 240,
+      "y": 80,
+      "userValue": 7
+    },
+    {
+      "id": "lbl_eq",
+      "type": "TEXT_LABEL",
+      "x": 1560,
+      "y": 120,
+      "userValue": "="
+    },
+    {
+      "id": "out",
+      "type": "BIG_NUMBER_OUTPUT",
+      "x": 1200,
+      "y": 80,
+      "userValue": null
+    },
+    {
+      "id": "pp_a0_b0",
+      "type": "AND",
+      "x": 440,
+      "y": 160,
+      "userValue": null
+    },
+    {
+      "id": "pp_a0_b1",
+      "type": "AND",
+      "x": 440,
+      "y": 280,
+      "userValue": null
+    },
+    {
+      "id": "pp_a0_b2",
+      "type": "AND",
+      "x": 440,
+      "y": 400,
+      "userValue": null
+    },
+    {
+      "id": "pp_a0_b3",
+      "type": "AND",
+      "x": 440,
+      "y": 520,
+      "userValue": null
+    },
+    {
+      "id": "pp_a1_b0",
+      "type": "AND",
+      "x": 520,
+      "y": 160,
+      "userValue": null
+    },
+    {
+      "id": "pp_a1_b1",
+      "type": "AND",
+      "x": 520,
+      "y": 280,
+      "userValue": null
+    },
+    {
+      "id": "pp_a1_b2",
+      "type": "AND",
+      "x": 520,
+      "y": 400,
+      "userValue": null
+    },
+    {
+      "id": "pp_a1_b3",
+      "type": "AND",
+      "x": 520,
+      "y": 520,
+      "userValue": null
+    },
+    {
+      "id": "pp_a2_b0",
+      "type": "AND",
+      "x": 600,
+      "y": 160,
+      "userValue": null
+    },
+    {
+      "id": "pp_a2_b1",
+      "type": "AND",
+      "x": 600,
+      "y": 280,
+      "userValue": null
+    },
+    {
+      "id": "pp_a2_b2",
+      "type": "AND",
+      "x": 600,
+      "y": 400,
+      "userValue": null
+    },
+    {
+      "id": "pp_a2_b3",
+      "type": "AND",
+      "x": 600,
+      "y": 520,
+      "userValue": null
+    },
+    {
+      "id": "pp_a3_b0",
+      "type": "AND",
+      "x": 680,
+      "y": 160,
+      "userValue": null
+    },
+    {
+      "id": "pp_a3_b1",
+      "type": "AND",
+      "x": 680,
+      "y": 280,
+      "userValue": null
+    },
+    {
+      "id": "pp_a3_b2",
+      "type": "AND",
+      "x": 680,
+      "y": 400,
+      "userValue": null
+    },
+    {
+      "id": "pp_a3_b3",
+      "type": "AND",
+      "x": 680,
+      "y": 520,
+      "userValue": null
+    },
+    {
+      "id": "ha01_1_xor",
+      "type": "XOR",
+      "x": 800,
+      "y": 200,
+      "userValue": null
+    },
+    {
+      "id": "ha01_1_and",
+      "type": "AND",
+      "x": 800,
+      "y": 280,
+      "userValue": null
+    },
+    {
+      "id": "fa01_2_x1",
+      "type": "XOR",
+      "x": 840,
+      "y": 360,
+      "userValue": null
+    },
+    {
+      "id": "fa01_2_a1",
+      "type": "AND",
+      "x": 840,
+      "y": 440,
+      "userValue": null
+    },
+    {
+      "id": "fa01_2_x2",
+      "type": "XOR",
+      "x": 960,
+      "y": 320,
+      "userValue": null
+    },
+    {
+      "id": "fa01_2_a2",
+      "type": "AND",
+      "x": 960,
+      "y": 400,
+      "userValue": null
+    },
+    {
+      "id": "fa01_2_or",
+      "type": "OR",
+      "x": 1080,
+      "y": 360,
+      "userValue": null
+    },
+    {
+      "id": "fa01_3_x1",
+      "type": "XOR",
+      "x": 840,
+      "y": 520,
+      "userValue": null
+    },
+    {
+      "id": "fa01_3_a1",
+      "type": "AND",
+      "x": 840,
+      "y": 600,
+      "userValue": null
+    },
+    {
+      "id": "fa01_3_x2",
+      "type": "XOR",
+      "x": 960,
+      "y": 480,
+      "userValue": null
+    },
+    {
+      "id": "fa01_3_a2",
+      "type": "AND",
+      "x": 960,
+      "y": 560,
+      "userValue": null
+    },
+    {
+      "id": "fa01_3_or",
+      "type": "OR",
+      "x": 1080,
+      "y": 520,
+      "userValue": null
+    },
+    {
+      "id": "ha01_4_xor",
+      "type": "XOR",
+      "x": 840,
+      "y": 680,
+      "userValue": null
+    },
+    {
+      "id": "ha01_4_and",
+      "type": "AND",
+      "x": 840,
+      "y": 760,
+      "userValue": null
+    },
+    {
+      "id": "ha23_3_xor",
+      "type": "XOR",
+      "x": 800,
+      "y": 880,
+      "userValue": null
+    },
+    {
+      "id": "ha23_3_and",
+      "type": "AND",
+      "x": 800,
+      "y": 960,
+      "userValue": null
+    },
+    {
+      "id": "fa23_4_x1",
+      "type": "XOR",
+      "x": 840,
+      "y": 1040,
+      "userValue": null
+    },
+    {
+      "id": "fa23_4_a1",
+      "type": "AND",
+      "x": 840,
+      "y": 1120,
+      "userValue": null
+    },
+    {
+      "id": "fa23_4_x2",
+      "type": "XOR",
+      "x": 960,
+      "y": 1000,
+      "userValue": null
+    },
+    {
+      "id": "fa23_4_a2",
+      "type": "AND",
+      "x": 960,
+      "y": 1080,
+      "userValue": null
+    },
+    {
+      "id": "fa23_4_or",
+      "type": "OR",
+      "x": 1080,
+      "y": 1040,
+      "userValue": null
+    },
+    {
+      "id": "fa23_5_x1",
+      "type": "XOR",
+      "x": 840,
+      "y": 1200,
+      "userValue": null
+    },
+    {
+      "id": "fa23_5_a1",
+      "type": "AND",
+      "x": 840,
+      "y": 1280,
+      "userValue": null
+    },
+    {
+      "id": "fa23_5_x2",
+      "type": "XOR",
+      "x": 960,
+      "y": 1160,
+      "userValue": null
+    },
+    {
+      "id": "fa23_5_a2",
+      "type": "AND",
+      "x": 960,
+      "y": 1240,
+      "userValue": null
+    },
+    {
+      "id": "fa23_5_or",
+      "type": "OR",
+      "x": 1080,
+      "y": 1200,
+      "userValue": null
+    },
+    {
+      "id": "ha23_6_xor",
+      "type": "XOR",
+      "x": 840,
+      "y": 1360,
+      "userValue": null
+    },
+    {
+      "id": "ha23_6_and",
+      "type": "AND",
+      "x": 840,
+      "y": 1440,
+      "userValue": null
+    },
+    {
+      "id": "ha2_2_xor",
+      "type": "XOR",
+      "x": 1200,
+      "y": 480,
+      "userValue": null
+    },
+    {
+      "id": "ha2_2_and",
+      "type": "AND",
+      "x": 1200,
+      "y": 560,
+      "userValue": null
+    },
+    {
+      "id": "fa2_3_x1",
+      "type": "XOR",
+      "x": 1200,
+      "y": 640,
+      "userValue": null
+    },
+    {
+      "id": "fa2_3_a1",
+      "type": "AND",
+      "x": 1200,
+      "y": 720,
+      "userValue": null
+    },
+    {
+      "id": "fa2_3_x2",
+      "type": "XOR",
+      "x": 1320,
+      "y": 600,
+      "userValue": null
+    },
+    {
+      "id": "fa2_3_a2",
+      "type": "AND",
+      "x": 1320,
+      "y": 680,
+      "userValue": null
+    },
+    {
+      "id": "fa2_3_or",
+      "type": "OR",
+      "x": 1440,
+      "y": 640,
+      "userValue": null
+    },
+    {
+      "id": "fa2_4_x1",
+      "type": "XOR",
+      "x": 1200,
+      "y": 800,
+      "userValue": null
+    },
+    {
+      "id": "fa2_4_a1",
+      "type": "AND",
+      "x": 1200,
+      "y": 880,
+      "userValue": null
+    },
+    {
+      "id": "fa2_4_x2",
+      "type": "XOR",
+      "x": 1320,
+      "y": 760,
+      "userValue": null
+    },
+    {
+      "id": "fa2_4_a2",
+      "type": "AND",
+      "x": 1320,
+      "y": 840,
+      "userValue": null
+    },
+    {
+      "id": "fa2_4_or",
+      "type": "OR",
+      "x": 1440,
+      "y": 800,
+      "userValue": null
+    },
+    {
+      "id": "fa2_5_x1",
+      "type": "XOR",
+      "x": 1200,
+      "y": 960,
+      "userValue": null
+    },
+    {
+      "id": "fa2_5_a1",
+      "type": "AND",
+      "x": 1200,
+      "y": 1040,
+      "userValue": null
+    },
+    {
+      "id": "fa2_5_x2",
+      "type": "XOR",
+      "x": 1320,
+      "y": 920,
+      "userValue": null
+    },
+    {
+      "id": "fa2_5_a2",
+      "type": "AND",
+      "x": 1320,
+      "y": 1000,
+      "userValue": null
+    },
+    {
+      "id": "fa2_5_or",
+      "type": "OR",
+      "x": 1440,
+      "y": 960,
+      "userValue": null
+    },
+    {
+      "id": "ha2_6_xor",
+      "type": "XOR",
+      "x": 1200,
+      "y": 1120,
+      "userValue": null
+    },
+    {
+      "id": "ha2_6_and",
+      "type": "AND",
+      "x": 1200,
+      "y": 1200,
+      "userValue": null
+    },
+    {
+      "id": "ha2_7_xor",
+      "type": "XOR",
+      "x": 1200,
+      "y": 1280,
+      "userValue": null
+    },
+    {
+      "id": "ha2_7_and",
+      "type": "AND",
+      "x": 1200,
+      "y": 1360,
+      "userValue": null
+    },
+    {
+      "id": "comp_7bf556e0-482d-4337-be56-fb550ee850b9",
+      "type": "TEXT_LABEL",
+      "x": 160,
+      "y": 160,
+      "userValue": "x"
+    },
+    {
+      "id": "comp_26df4210-8bc7-436b-b7b8-fc38e5b53ef2",
+      "type": "TEXT_LABEL",
+      "x": 1080,
+      "y": 160,
+      "userValue": "="
+    }
+  ],
+  "wires": [
+    {
+      "id": "w0",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 3,
+      "toComponentId": "pp_a0_b0",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w1",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 3,
+      "toComponentId": "pp_a0_b0",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w2",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 3,
+      "toComponentId": "pp_a0_b1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w3",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 2,
+      "toComponentId": "pp_a0_b1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w4",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 3,
+      "toComponentId": "pp_a0_b2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w5",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 1,
+      "toComponentId": "pp_a0_b2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w6",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 3,
+      "toComponentId": "pp_a0_b3",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w7",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 0,
+      "toComponentId": "pp_a0_b3",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w8",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 2,
+      "toComponentId": "pp_a1_b0",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w9",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 3,
+      "toComponentId": "pp_a1_b0",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w10",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 2,
+      "toComponentId": "pp_a1_b1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w11",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 2,
+      "toComponentId": "pp_a1_b1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w12",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 2,
+      "toComponentId": "pp_a1_b2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w13",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 1,
+      "toComponentId": "pp_a1_b2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w14",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 2,
+      "toComponentId": "pp_a1_b3",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w15",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 0,
+      "toComponentId": "pp_a1_b3",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w16",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 1,
+      "toComponentId": "pp_a2_b0",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w17",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 3,
+      "toComponentId": "pp_a2_b0",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w18",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 1,
+      "toComponentId": "pp_a2_b1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w19",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 2,
+      "toComponentId": "pp_a2_b1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w20",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 1,
+      "toComponentId": "pp_a2_b2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w21",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 1,
+      "toComponentId": "pp_a2_b2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w22",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 1,
+      "toComponentId": "pp_a2_b3",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w23",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 0,
+      "toComponentId": "pp_a2_b3",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w24",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 0,
+      "toComponentId": "pp_a3_b0",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w25",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 3,
+      "toComponentId": "pp_a3_b0",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w26",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 0,
+      "toComponentId": "pp_a3_b1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w27",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 2,
+      "toComponentId": "pp_a3_b1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w28",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 0,
+      "toComponentId": "pp_a3_b2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w29",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 1,
+      "toComponentId": "pp_a3_b2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w30",
+      "fromComponentId": "in_a",
+      "fromOutputIndex": 0,
+      "toComponentId": "pp_a3_b3",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w31",
+      "fromComponentId": "in_b",
+      "fromOutputIndex": 0,
+      "toComponentId": "pp_a3_b3",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w32",
+      "fromComponentId": "pp_a1_b0",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha01_1_xor",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w33",
+      "fromComponentId": "pp_a0_b1",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha01_1_xor",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w34",
+      "fromComponentId": "pp_a1_b0",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha01_1_and",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w35",
+      "fromComponentId": "pp_a0_b1",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha01_1_and",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w36",
+      "fromComponentId": "pp_a2_b0",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_2_x1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w37",
+      "fromComponentId": "pp_a1_b1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_2_x1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w38",
+      "fromComponentId": "pp_a2_b0",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_2_a1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w39",
+      "fromComponentId": "pp_a1_b1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_2_a1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w40",
+      "fromComponentId": "fa01_2_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_2_x2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w41",
+      "fromComponentId": "ha01_1_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_2_x2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w42",
+      "fromComponentId": "fa01_2_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_2_a2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w43",
+      "fromComponentId": "ha01_1_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_2_a2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w44",
+      "fromComponentId": "fa01_2_a1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_2_or",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w45",
+      "fromComponentId": "fa01_2_a2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_2_or",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w46",
+      "fromComponentId": "pp_a3_b0",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_3_x1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w47",
+      "fromComponentId": "pp_a2_b1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_3_x1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w48",
+      "fromComponentId": "pp_a3_b0",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_3_a1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w49",
+      "fromComponentId": "pp_a2_b1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_3_a1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w50",
+      "fromComponentId": "fa01_3_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_3_x2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w51",
+      "fromComponentId": "fa01_2_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_3_x2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w52",
+      "fromComponentId": "fa01_3_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_3_a2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w53",
+      "fromComponentId": "fa01_2_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_3_a2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w54",
+      "fromComponentId": "fa01_3_a1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_3_or",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w55",
+      "fromComponentId": "fa01_3_a2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa01_3_or",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w56",
+      "fromComponentId": "pp_a3_b1",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha01_4_xor",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w57",
+      "fromComponentId": "fa01_3_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha01_4_xor",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w58",
+      "fromComponentId": "pp_a3_b1",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha01_4_and",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w59",
+      "fromComponentId": "fa01_3_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha01_4_and",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w60",
+      "fromComponentId": "pp_a1_b2",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha23_3_xor",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w61",
+      "fromComponentId": "pp_a0_b3",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha23_3_xor",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w62",
+      "fromComponentId": "pp_a1_b2",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha23_3_and",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w63",
+      "fromComponentId": "pp_a0_b3",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha23_3_and",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w64",
+      "fromComponentId": "pp_a2_b2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_4_x1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w65",
+      "fromComponentId": "pp_a1_b3",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_4_x1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w66",
+      "fromComponentId": "pp_a2_b2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_4_a1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w67",
+      "fromComponentId": "pp_a1_b3",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_4_a1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w68",
+      "fromComponentId": "fa23_4_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_4_x2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w69",
+      "fromComponentId": "ha23_3_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_4_x2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w70",
+      "fromComponentId": "fa23_4_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_4_a2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w71",
+      "fromComponentId": "ha23_3_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_4_a2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w72",
+      "fromComponentId": "fa23_4_a1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_4_or",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w73",
+      "fromComponentId": "fa23_4_a2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_4_or",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w74",
+      "fromComponentId": "pp_a3_b2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_5_x1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w75",
+      "fromComponentId": "pp_a2_b3",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_5_x1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w76",
+      "fromComponentId": "pp_a3_b2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_5_a1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w77",
+      "fromComponentId": "pp_a2_b3",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_5_a1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w78",
+      "fromComponentId": "fa23_5_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_5_x2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w79",
+      "fromComponentId": "fa23_4_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_5_x2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w80",
+      "fromComponentId": "fa23_5_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_5_a2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w81",
+      "fromComponentId": "fa23_4_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_5_a2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w82",
+      "fromComponentId": "fa23_5_a1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_5_or",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w83",
+      "fromComponentId": "fa23_5_a2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa23_5_or",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w84",
+      "fromComponentId": "pp_a3_b3",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha23_6_xor",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w85",
+      "fromComponentId": "fa23_5_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha23_6_xor",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w86",
+      "fromComponentId": "pp_a3_b3",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha23_6_and",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w87",
+      "fromComponentId": "fa23_5_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha23_6_and",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w88",
+      "fromComponentId": "fa01_2_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_2_xor",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w89",
+      "fromComponentId": "pp_a0_b2",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_2_xor",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w90",
+      "fromComponentId": "fa01_2_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_2_and",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w91",
+      "fromComponentId": "pp_a0_b2",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_2_and",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w92",
+      "fromComponentId": "fa01_3_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_3_x1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w93",
+      "fromComponentId": "ha23_3_xor",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_3_x1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w94",
+      "fromComponentId": "fa01_3_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_3_a1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w95",
+      "fromComponentId": "ha23_3_xor",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_3_a1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w96",
+      "fromComponentId": "fa2_3_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_3_x2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w97",
+      "fromComponentId": "ha2_2_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_3_x2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w98",
+      "fromComponentId": "fa2_3_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_3_a2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w99",
+      "fromComponentId": "ha2_2_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_3_a2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w100",
+      "fromComponentId": "fa2_3_a1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_3_or",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w101",
+      "fromComponentId": "fa2_3_a2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_3_or",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w102",
+      "fromComponentId": "ha01_4_xor",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_4_x1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w103",
+      "fromComponentId": "fa23_4_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_4_x1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w104",
+      "fromComponentId": "ha01_4_xor",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_4_a1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w105",
+      "fromComponentId": "fa23_4_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_4_a1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w106",
+      "fromComponentId": "fa2_4_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_4_x2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w107",
+      "fromComponentId": "fa2_3_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_4_x2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w108",
+      "fromComponentId": "fa2_4_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_4_a2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w109",
+      "fromComponentId": "fa2_3_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_4_a2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w110",
+      "fromComponentId": "fa2_4_a1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_4_or",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w111",
+      "fromComponentId": "fa2_4_a2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_4_or",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w112",
+      "fromComponentId": "ha01_4_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_5_x1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w113",
+      "fromComponentId": "fa23_5_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_5_x1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w114",
+      "fromComponentId": "ha01_4_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_5_a1",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w115",
+      "fromComponentId": "fa23_5_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_5_a1",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w116",
+      "fromComponentId": "fa2_5_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_5_x2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w117",
+      "fromComponentId": "fa2_4_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_5_x2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w118",
+      "fromComponentId": "fa2_5_x1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_5_a2",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w119",
+      "fromComponentId": "fa2_4_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_5_a2",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w120",
+      "fromComponentId": "fa2_5_a1",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_5_or",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w121",
+      "fromComponentId": "fa2_5_a2",
+      "fromOutputIndex": 0,
+      "toComponentId": "fa2_5_or",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w122",
+      "fromComponentId": "ha23_6_xor",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_6_xor",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w123",
+      "fromComponentId": "fa2_5_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_6_xor",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w124",
+      "fromComponentId": "ha23_6_xor",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_6_and",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w125",
+      "fromComponentId": "fa2_5_or",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_6_and",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w126",
+      "fromComponentId": "ha23_6_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_7_xor",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w127",
+      "fromComponentId": "ha2_6_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_7_xor",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w128",
+      "fromComponentId": "ha23_6_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_7_and",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w129",
+      "fromComponentId": "ha2_6_and",
+      "fromOutputIndex": 0,
+      "toComponentId": "ha2_7_and",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w130",
+      "fromComponentId": "ha2_7_xor",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 0
+    },
+    {
+      "id": "w131",
+      "fromComponentId": "ha2_6_xor",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 1
+    },
+    {
+      "id": "w132",
+      "fromComponentId": "fa2_5_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 2
+    },
+    {
+      "id": "w133",
+      "fromComponentId": "fa2_4_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 3
+    },
+    {
+      "id": "w134",
+      "fromComponentId": "fa2_3_x2",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 4
+    },
+    {
+      "id": "w135",
+      "fromComponentId": "ha2_2_xor",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 5
+    },
+    {
+      "id": "w136",
+      "fromComponentId": "ha01_1_xor",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 6
+    },
+    {
+      "id": "w137",
+      "fromComponentId": "pp_a0_b0",
+      "fromOutputIndex": 0,
+      "toComponentId": "out",
+      "toInputIndex": 7
+    }
+  ]
+}

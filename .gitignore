@@ -1,0 +1,15 @@
+# Ruby / Bundler
+.bundle/
+vendor/bundle/
+
+# Sinatra / Rack
+*.pid
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "id": "title",
+      "type": "TEXT_LABEL",
+      "x": 80,
+      "y": 40,
+      "userValue": "Half Adder"
+    },
+    {
+      "id": "input_a",
+      "type": "BINARY_INPUT",
+      "x": 80,
+      "y": 160,
+      "userValue": 1
+    },
+    {
+      "id": "input_b",
+      "type": "BINARY_INPUT",
+      "x": 80,
+      "y": 320,
+      "userValue": 1
+    },
+    {
+      "id": "xor_gate",
+      "type": "XOR",
+      "x": 280,
+      "y": 160,
+      "userValue": null
+    },
+    {
+      "id": "and_gate",
+      "type": "AND",
+      "x": 280,
+      "y": 320,
+      "userValue": null
+    },
+    {
+      "id": "sum_out",
+      "type": "BINARY_OUTPUT",
+      "x": 600,
+      "y": 320,
+      "userValue": null
+    },
+    {
+      "id": "carry_out",
+      "type": "BINARY_OUTPUT",
+      "x": 480,
+      "y": 320,
+      "userValue": null
+    },
+    {
+      "id": "comp_e546cd2b-38cb-4509-b483-8c8517212c27",
+      "type": "DECIMAL_DISPLAY",
+      "x": 560,
+      "y": 440,
+      "userValue": null
+    }
+  ],
+  "wires": [
+    {
+      "id": "wire_a_xor",
+      "fromComponentId": "input_a",
+      "fromOutputIndex": 0,
+      "toComponentId": "xor_gate",
+      "toInputIndex": 0
+    },
+    {
+      "id": "wire_a_and",
+      "fromComponentId": "input_a",
+      "fromOutputIndex": 0,
+      "toComponentId": "and_gate",
+      "toInputIndex": 0
+    },
+    {
+      "id": "wire_b_xor",
+      "fromComponentId": "input_b",
+      "fromOutputIndex": 0,
+      "toComponentId": "xor_gate",
+      "toInputIndex": 1
+    },
+    {
+      "id": "wire_b_and",
+      "fromComponentId": "input_b",
+      "fromOutputIndex": 0,
+      "toComponentId": "and_gate",
+      "toInputIndex": 1
+    },
+    {
+      "id": "wire_xor_sum",
+      "fromComponentId": "xor_gate",
+      "fromOutputIndex": 0,
+      "toComponentId": "sum_out",
+      "toInputIndex": 0
+    },
+    {
+      "id": "wire_and_carry",
+      "fromComponentId": "and_gate",
+      "fromOutputIndex": 0,
+      "toComponentId": "carry_out",
+      "toInputIndex": 0
+    },
+    {
+      "id": "wire_6b4f09f6-98f4-44aa-b62a-dedbd87e3ba3",
+      "fromComponentId": "xor_gate",
+      "fromOutputIndex": 0,
+      "toComponentId": "comp_e546cd2b-38cb-4509-b483-8c8517212c27",
+      "toInputIndex": 3
+    },
+    {
+      "id": "wire_08bc6089-5421-4e22-b76d-ac1bc799272b",
+      "fromComponentId": "and_gate",
+      "fromOutputIndex": 0,
+      "toComponentId": "comp_e546cd2b-38cb-4509-b483-8c8517212c27",
+      "toInputIndex": 2
+    }
+  ]
+}
